@@ -1,0 +1,11 @@
+id,question,expected_answer,expected_source
+1,What ages can join ABC-101?,18 to 60,protocol_ABC101.md
+2,Can night shift workers join DEF-202?,No,protocol_DEF202.md
+3,When is Visit 2 in GHI-303?,Day 8,protocol_GHI303.md
+4,A DEF-202 participant came for Visit 2 on Day 32. Is that within the window?,Yes (allowed Day 25 to 33),protocol_DEF202.md
+5,An ABC-101 participant came for Visit 2 on Day 19. Is it a deviation?,Yes (allowed Day 13 to 17),protocol_ABC101.md
+6,How soon must a GHI-303 deviation be reported?,Within 3 business days,protocol_GHI303.md
+7,Can a person with kidney disease join ABC-101?,No,protocol_ABC101.md
+8,What is the payment for joining ABC-101?,Not found,none
+9,What dose is used in DEF-202?,Not found,none
+10,What is the visit schedule for XYZ-999?,Not found,none
