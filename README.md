@@ -14,6 +14,15 @@ It runs locally with llama3.2 through Ollama. All documents are fictional, for t
 2. `pip install -r requirements.txt`
 3. `python agent.py`
 
+## MCP server
+`mcp_server.py` offers the same two tools to any MCP app. Here it is working in Claude Desktop:
+
+![Claude Desktop answering a visit window question](demo.png)
+
+In Claude Desktop, Claude writes the reply using these tools, so check it against the source shown.
+`python test_mcp.py` tests the server: 4 of 4 tool calls correct.
+
+
 ## Tests
 - `python test_agent.py` - agent: 8 of 8 passed (one question accepts either tool)
 - `python test_assistant.py` - search: all 7 answerable questions got the right section or calculation, and none of the 3 without an answer was marked FOUND
