@@ -26,9 +26,15 @@ def search(question):
     return best
 
 if __name__ == "__main__":
-    answer = search(input("Ask a question: "))
+    from check_window import check_window
+
+    question = input("Ask a question: ")
+    window = check_window(question)
+    answer = window or search(question)
     if answer:
         print(answer["text"])
+        if window:
+            print("Rule:", window["rule"])
         print("Source:", answer["source"], "-", answer["heading"])
     else:
         print("Not found")
